@@ -60,9 +60,9 @@ document.getElementById("searchResults");
 
 function renderProducts(items, container){
 
-container.innerHTML="";
+container.innerHTML = "";
 
-items.forEach(product=>{
+items.forEach(product => {
 
 container.innerHTML += `
 
@@ -75,8 +75,6 @@ onclick="openModal(
 '${product.seller}',
 '${product.description}'
 )">
-
-
 
 <img src="${product.image}">
 
@@ -94,27 +92,32 @@ ${product.price}
 
 }
 
-renderProducts(products,productsContainer);
-renderProducts(products,searchResults);
+renderProducts(products, productsContainer);
+renderProducts(products, searchResults);
 
-document.querySelectorAll(".category")
-.forEach(button=>{
+document
+.querySelectorAll(".category")
+.forEach(button => {
 
-button.addEventListener("click",()=>{
+button.addEventListener("click", () => {
 
 const category =
 button.dataset.category;
 
-if(category==="all"){
+if(category === "all"){
 
-renderProducts(products,productsContainer);
+renderProducts(
+products,
+productsContainer
+);
+
 return;
 
 }
 
 const filtered =
 products.filter(
-p=>p.category===category
+p => p.category === category
 );
 
 renderProducts(
@@ -128,7 +131,7 @@ productsContainer
 
 document
 .getElementById("searchInput")
-.addEventListener("keyup",(e)=>{
+.addEventListener("keyup", (e) => {
 
 const value =
 e.target.value.toLowerCase();
@@ -151,7 +154,7 @@ function showPage(pageId){
 
 document
 .querySelectorAll(".page")
-.forEach(page=>{
+.forEach(page => {
 
 page.classList.remove("active");
 
@@ -175,52 +178,51 @@ seller,
 description
 ){
 
-document.getElementById(
-"modalTitle"
-).innerText=name;
+document
+.getElementById("modalTitle")
+.innerText = name;
 
-document.getElementById(
-"modalPrice"
-).innerText=price;
+document
+.getElementById("modalPrice")
+.innerText = price;
 
-document.getElementById(
-"modalCondition"
-).innerText=
+document
+.getElementById("modalCondition")
+.innerText =
 "Condition: " + condition;
 
-document.getElementById(
-"modalSeller"
-).innerText=
+document
+.getElementById("modalSeller")
+.innerText =
 "Seller: " + seller;
 
-document.getElementById(
-"modalDescription"
-).innerText=
+document
+.getElementById("modalDescription")
+.innerText =
 description;
 
-document.getElementById(
-"modalImage"
-).src=image;
+document
+.getElementById("modalImage")
+.src = image;
 
-modal.style.display=
-"flex";
+modal.style.display = "flex";
 
 }
 
 document
 .getElementById("closeModal")
-.onclick=()=>{
+.onclick = () => {
 
-modal.style.display=
+modal.style.display =
 "none";
 
 };
 
-window.onclick=(e)=>{
+window.onclick = (e) => {
 
-if(e.target===modal){
+if(e.target === modal){
 
-modal.style.display=
+modal.style.display =
 "none";
 
 }
