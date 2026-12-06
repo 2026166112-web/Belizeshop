@@ -37,10 +37,16 @@ margin-top:20px;
 .categories{
 display:flex;
 gap:10px;
-overflow:auto;
+overflow-x:auto;
+overflow-y:hidden;
 margin-bottom:25px;
+scrollbar-width:none;
+-ms-overflow-style:none;
 }
 
+.categories::-webkit-scrollbar{
+display:none;
+}
 .category{
 background:#1b1b1b;
 color:white;
