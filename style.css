@@ -188,16 +188,6 @@ margin-bottom:15px;
 float:right;
 font-size:30px;
 cursor:pointer;
-}.badge{
-position:absolute;
-top:12px;
-left:12px;
-background:#ff3b30;
-padding:6px 10px;
-font-size:12px;
-font-weight:bold;
-border-radius:8px;
-z-index:5;
 }
 
 .product{
