@@ -13,90 +13,91 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
 </head>
 <body>
 
-<!-- HOME -->
+<!-- HOME PAGE -->
 
 <div id="home-page" class="page active">
 
-<h1 class="logo">
-Belize<span>Shop</span>
-</h1>
+    <h1 class="logo">
+        Belize<span>Shop</span>
+    </h1>
 
-<h2>Categories</h2>
+    <h2>Categories</h2>
 
-<div class="categories">
+    <div class="categories">
 
-<button class="category" data-category="all">
-All
-</button>
+        <button class="category" data-category="all">
+            All
+        </button>
 
-<button class="category" data-category="electronics">
-Electronics
-</button>
+        <button class="category" data-category="electronics">
+            Electronics
+        </button>
 
-<button class="category" data-category="clothing">
-Clothing
-</button>
+        <button class="category" data-category="clothing">
+            Clothing
+        </button>
 
-<button class="category" data-category="home">
-Home
-</button>
+        <button class="category" data-category="home">
+            Home
+        </button>
 
-<button class="category" data-category="gifts">
-Gifts
-</button>
+        <button class="category" data-category="gifts">
+            Gifts
+        </button>
+
+    </div>
+
+    <h2>Featured Products</h2>
+
+    <div id="products" class="products"></div>
 
 </div>
 
-<h2>Featured Products</h2>
-
-<div id="products" class="products"></div>
-
-</div>
-
-<!-- SEARCH -->
+<!-- SEARCH PAGE -->
 
 <div id="search-page" class="page">
 
-<h1 class="logo">
-Belize<span>Shop</span>
-</h1>
+    <h1 class="logo">
+        Belize<span>Shop</span>
+    </h1>
 
-<input
-type="text"
-id="searchInput"
-placeholder="Search products...">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search products..."
+    >
 
-<div id="searchResults" class="products"></div>
+    <div id="searchResults" class="products"></div>
 
 </div>
 
-<!-- PROFILE -->
+<!-- PROFILE PAGE -->
 
 <div id="profile-page" class="page">
 
-<h1 class="logo">
-Belize<span>Shop</span>
-</h1>
+    <h1 class="logo">
+        Belize<span>Shop</span>
+    </h1>
 
-<div class="profile-card">
+    <div class="profile-card">
 
-<div class="avatar">
-<i class="fas fa-user"></i>
-</div>
+        <div class="avatar">
+            <i class="fas fa-user"></i>
+        </div>
 
-<h2>Welcome</h2>
+        <h2>Welcome</h2>
 
-<p>Buy and Sell on BelizeShop</p>
+        <p>Buy and Sell on BelizeShop</p>
 
-<button class="blue-btn">
-Sign In
-</button>
+        <button class="blue-btn">
+            Sign In
+        </button>
 
-<button class="outline-btn">
-Create Account
-</button>
+        <button class="outline-btn">
+            Create Account
+        </button>
 
-</div>
+    </div>
 
 </div>
 
@@ -104,57 +105,60 @@ Create Account
 
 <div id="modal" class="modal">
 
-<div class="modal-content">
+    <div class="modal-content">
 
-<span id="closeModal">&times;</span>
+        <span id="closeModal">&times;</span>
 
-<img id="modalImage" alt="Product">
+        <img
+            id="modalImage"
+            alt="Product Image"
+        >
 
-<h2 id="modalTitle"></h2>
+        <h2 id="modalTitle"></h2>
 
-<p id="modalPrice"></p>
+        <p id="modalPrice"></p>
 
-<p id="modalCondition"></p>
+        <p id="modalCondition"></p>
 
-<p id="modalSeller"></p>
+        <p id="modalSeller"></p>
 
-<p id="modalDescription"></p>
+        <p id="modalDescription"></p>
 
-<button class="blue-btn">
-Contact Seller
-</button>
+        <button class="blue-btn">
+            Contact Seller
+        </button>
+
+    </div>
 
 </div>
 
-</div>
-
-<!-- NAVIGATION -->
+<!-- BOTTOM NAVIGATION -->
 
 <nav class="bottom-nav">
 
-<button onclick="showPage('home-page')">
+    <button onclick="showPage('home-page')">
 
-<i class="fas fa-home"></i>
+        <i class="fas fa-home"></i>
 
-<span>Home</span>
+        <span>Home</span>
 
-</button>
+    </button>
 
-<button onclick="showPage('search-page')">
+    <button onclick="showPage('search-page')">
 
-<i class="fas fa-search"></i>
+        <i class="fas fa-search"></i>
 
-<span>Search</span>
+        <span>Search</span>
 
-</button>
+    </button>
 
-<button onclick="showPage('profile-page')">
+    <button onclick="showPage('profile-page')">
 
-<i class="fas fa-user"></i>
+        <i class="fas fa-user"></i>
 
-<span>Profile</span>
+        <span>Profile</span>
 
-</button>
+    </button>
 
 </nav>
 
