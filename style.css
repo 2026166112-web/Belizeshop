@@ -10,6 +10,7 @@ body{
     color:white;
     padding:20px;
     padding-bottom:100px;
+    min-height:100vh;
 }
 
 .logo{
@@ -232,7 +233,7 @@ input{
     color:#bbb;
 }
 
-/* LAPTOP + DESKTOP */
+/* LAPTOP & DESKTOP */
 
 @media screen and (min-width:1024px){
 
@@ -250,8 +251,9 @@ input{
         font-size:56px;
     }
 
-    .modal-content{
+    .profile-card{
         max-width:500px;
+        margin:auto;
     }
 
 }
