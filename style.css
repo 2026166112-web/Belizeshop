@@ -202,3 +202,11 @@ transition:.3s;
 .product:hover{
 transform:translateY(-3px);
 }
+@media screen and (min-width: 1024px){
+
+.products{
+grid-template-columns:
+repeat(4,1fr);
+}
+
+}
