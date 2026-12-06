@@ -1,25 +1,164 @@
-<div id="modal" class="modal">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BelizeShop</title>
 
-    <div class="modal-content">
+<link rel="stylesheet" href="style.css">
 
-        <span id="closeModal">&times;</span>
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-        <img id="modalImage" alt="Product Image">
+</head>
+<body>
 
-        <h2 id="modalTitle"></h2>
+<!-- HOME -->
 
-        <p id="modalPrice"></p>
+<div id="home-page" class="page active">
 
-        <p id="modalCondition"></p>
+<h1 class="logo">
+Belize<span>Shop</span>
+</h1>
 
-        <p id="modalSeller"></p>
+<h2>Categories</h2>
 
-        <p id="modalDescription"></p>
+<div class="categories">
 
-        <button class="blue-btn">
-            Contact Seller
-        </button>
+<button class="category" data-category="all">
+All
+</button>
 
-    </div>
+<button class="category" data-category="electronics">
+Electronics
+</button>
+
+<button class="category" data-category="clothing">
+Clothing
+</button>
+
+<button class="category" data-category="home">
+Home
+</button>
+
+<button class="category" data-category="gifts">
+Gifts
+</button>
 
 </div>
+
+<h2>Featured Products</h2>
+
+<div id="products" class="products"></div>
+
+</div>
+
+<!-- SEARCH -->
+
+<div id="search-page" class="page">
+
+<h1 class="logo">
+Belize<span>Shop</span>
+</h1>
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search products...">
+
+<div id="searchResults" class="products"></div>
+
+</div>
+
+<!-- PROFILE -->
+
+<div id="profile-page" class="page">
+
+<h1 class="logo">
+Belize<span>Shop</span>
+</h1>
+
+<div class="profile-card">
+
+<div class="avatar">
+<i class="fas fa-user"></i>
+</div>
+
+<h2>Welcome</h2>
+
+<p>Buy and Sell on BelizeShop</p>
+
+<button class="blue-btn">
+Sign In
+</button>
+
+<button class="outline-btn">
+Create Account
+</button>
+
+</div>
+
+</div>
+
+<!-- PRODUCT MODAL -->
+
+<div id="modal" class="modal">
+
+<div class="modal-content">
+
+<span id="closeModal">&times;</span>
+
+<img id="modalImage" alt="Product">
+
+<h2 id="modalTitle"></h2>
+
+<p id="modalPrice"></p>
+
+<p id="modalCondition"></p>
+
+<p id="modalSeller"></p>
+
+<p id="modalDescription"></p>
+
+<button class="blue-btn">
+Contact Seller
+</button>
+
+</div>
+
+</div>
+
+<!-- NAVIGATION -->
+
+<nav class="bottom-nav">
+
+<button onclick="showPage('home-page')">
+
+<i class="fas fa-home"></i>
+
+<span>Home</span>
+
+</button>
+
+<button onclick="showPage('search-page')">
+
+<i class="fas fa-search"></i>
+
+<span>Search</span>
+
+</button>
+
+<button onclick="showPage('profile-page')">
+
+<i class="fas fa-user"></i>
+
+<span>Profile</span>
+
+</button>
+
+</nav>
+
+<script src="app.js"></script>
+
+</body>
+</html>
