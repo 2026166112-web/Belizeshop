@@ -7,7 +7,6 @@ category:"electronics",
 condition:"New",
 seller:"BelizeShop",
 description:"Premium wireless earbuds with charging case and long battery life.",
-sale:"20% OFF",
 image:"https://picsum.photos/300?1"
 },
 
@@ -18,7 +17,6 @@ category:"clothing",
 condition:"New",
 seller:"BelizeShop",
 description:"Comfortable everyday sneakers with modern design.",
-sale:"25% OFF",
 image:"https://picsum.photos/300?2"
 },
 
@@ -29,7 +27,6 @@ category:"electronics",
 condition:"New",
 seller:"BelizeShop",
 description:"Track activity and notifications on the go.",
-sale:"30% OFF",
 image:"https://picsum.photos/300?3"
 },
 
@@ -40,7 +37,6 @@ category:"gifts",
 condition:"New",
 seller:"BelizeShop",
 description:"Stylish handbag perfect for everyday use.",
-sale:"20% OFF",
 image:"https://picsum.photos/300?4"
 },
 
@@ -51,7 +47,6 @@ category:"home",
 condition:"New",
 seller:"BelizeShop",
 description:"Modern coffee maker for your home.",
-sale:"15% OFF",
 image:"https://picsum.photos/300?5"
 }
 
@@ -81,9 +76,7 @@ onclick="openModal(
 '${product.description}'
 )">
 
-<div class="badge">
-${product.sale}
-</div>
+
 
 <img src="${product.image}">
 
