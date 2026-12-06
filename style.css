@@ -1,218 +1,248 @@
 *{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Arial,sans-serif;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
 }
 
 body{
-background:#0f0f0f;
-color:white;
-padding:20px;
-padding-bottom:100px;
+    background:#0f0f0f;
+    color:white;
+    padding:20px;
+    padding-bottom:100px;
 }
 
 .logo{
-font-size:42px;
-margin-bottom:20px;
+    font-size:42px;
+    margin-bottom:25px;
+    font-weight:800;
 }
 
 .logo span{
-color:#0A84FF;
+    color:#0A84FF;
 }
 
 .page{
-display:none;
+    display:none;
 }
 
 .page.active{
-display:block;
+    display:block;
 }
 
 h2{
-margin-bottom:15px;
-margin-top:20px;
+    margin-top:20px;
+    margin-bottom:15px;
 }
 
 .categories{
-display:flex;
-gap:10px;
-overflow-x:auto;
-overflow-y:hidden;
-margin-bottom:25px;
-scrollbar-width:none;
--ms-overflow-style:none;
+    display:flex;
+    gap:10px;
+    overflow-x:auto;
+    overflow-y:hidden;
+    margin-bottom:25px;
+    scrollbar-width:none;
+    -ms-overflow-style:none;
 }
 
 .categories::-webkit-scrollbar{
-display:none;
+    display:none;
 }
+
 .category{
-background:#1b1b1b;
-color:white;
-border:none;
-padding:12px 15px;
-border-radius:12px;
-cursor:pointer;
+    background:#1b1b1b;
+    color:white;
+    border:none;
+    padding:12px 18px;
+    border-radius:12px;
+    cursor:pointer;
+    white-space:nowrap;
 }
 
 .category:hover{
-background:#0A84FF;
+    background:#0A84FF;
 }
 
 .products{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:15px;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
 }
 
 .product{
-background:#1b1b1b;
-padding:12px;
-border-radius:18px;
-cursor:pointer;
-}
-
-.product img{
-width:100%;
-height:160px;
-object-fit:cover;
-border-radius:12px;
-}
-
-.product h3{
-margin-top:10px;
-font-size:15px;
-}
-
-.price{
-color:#32D74B;
-font-weight:bold;
-margin-top:5px;
-}
-
-.bottom-nav{
-position:fixed;
-bottom:0;
-left:0;
-width:100%;
-height:75px;
-background:#121212;
-display:flex;
-justify-content:space-around;
-align-items:center;
-border-top:1px solid #222;
-}
-
-.bottom-nav button{
-background:none;
-border:none;
-color:white;
-cursor:pointer;
-display:flex;
-flex-direction:column;
-gap:5px;
-}
-
-.bottom-nav button:hover{
-color:#0A84FF;
-}
-
-.bottom-nav i{
-font-size:22px;
-}
-
-input{
-width:100%;
-padding:14px;
-border:none;
-border-radius:12px;
-background:#1b1b1b;
-color:white;
-margin-bottom:20px;
-}
-
-.profile-card{
-text-align:center;
-padding:30px;
-}
-
-.avatar{
-font-size:60px;
-margin-bottom:20px;
-}
-
-.blue-btn{
-background:#0A84FF;
-color:white;
-border:none;
-padding:12px;
-border-radius:12px;
-width:100%;
-margin-top:15px;
-cursor:pointer;
-}
-
-.outline-btn{
-background:none;
-color:white;
-border:1px solid white;
-padding:12px;
-border-radius:12px;
-width:100%;
-margin-top:10px;
-cursor:pointer;
-}
-
-.modal{
-display:none;
-position:fixed;
-top:0;
-left:0;
-width:100%;
-height:100%;
-background:rgba(0,0,0,.8);
-justify-content:center;
-align-items:center;
-}
-
-.modal-content{
-background:#1b1b1b;
-padding:20px;
-border-radius:20px;
-width:90%;
-max-width:400px;
-}
-
-.modal-content img{
-width:100%;
-border-radius:12px;
-margin-bottom:15px;
-}
-
-#closeModal{
-float:right;
-font-size:30px;
-cursor:pointer;
-}
-
-.product{
-position:relative;
-background:#1b1b1b;
-padding:12px;
-border-radius:18px;
-cursor:pointer;
-transition:.3s;
+    background:#1b1b1b;
+    padding:12px;
+    border-radius:18px;
+    cursor:pointer;
+    transition:.3s;
 }
 
 .product:hover{
-transform:translateY(-3px);
+    transform:translateY(-4px);
 }
-@media screen and (min-width: 1024px){
 
-.products{
-grid-template-columns:
-repeat(4,1fr);
+.product img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:12px;
 }
+
+.product h3{
+    margin-top:10px;
+    font-size:16px;
+}
+
+.price{
+    color:#32D74B;
+    font-size:22px;
+    font-weight:bold;
+    margin-top:8px;
+}
+
+.bottom-nav{
+    position:fixed;
+    left:0;
+    bottom:0;
+    width:100%;
+    height:75px;
+    background:#121212;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    border-top:1px solid #222;
+    z-index:9999;
+}
+
+.bottom-nav button{
+    background:none;
+    border:none;
+    color:white;
+    cursor:pointer;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:5px;
+}
+
+.bottom-nav i{
+    font-size:22px;
+}
+
+.bottom-nav button:hover{
+    color:#0A84FF;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#1b1b1b;
+    color:white;
+    margin-bottom:20px;
+}
+
+.profile-card{
+    text-align:center;
+    padding:30px;
+}
+
+.avatar{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.blue-btn{
+    background:#0A84FF;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:12px;
+    width:100%;
+    margin-top:15px;
+    cursor:pointer;
+}
+
+.outline-btn{
+    background:none;
+    color:white;
+    border:1px solid white;
+    padding:12px;
+    border-radius:12px;
+    width:100%;
+    margin-top:10px;
+    cursor:pointer;
+}
+
+.modal{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.85);
+    justify-content:center;
+    align-items:center;
+    z-index:99999;
+}
+
+.modal-content{
+    background:#1b1b1b;
+    padding:20px;
+    border-radius:20px;
+    width:90%;
+    max-width:450px;
+    text-align:left;
+    max-height:90vh;
+    overflow-y:auto;
+}
+
+.modal-content img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+    margin-bottom:15px;
+}
+
+#closeModal{
+    float:right;
+    font-size:32px;
+    cursor:pointer;
+    color:white;
+}
+
+#modalPrice{
+    color:#32D74B;
+    font-size:26px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+#modalCondition,
+#modalSeller{
+    color:#ddd;
+    margin-top:8px;
+}
+
+#modalDescription{
+    margin-top:12px;
+    line-height:1.6;
+    color:#bbb;
+}
+
+/* Laptop */
+
+@media screen and (min-width:1024px){
+
+    .products{
+        grid-template-columns:repeat(4,1fr);
+    }
+
+    .logo{
+        font-size:56px;
+    }
 
 }
