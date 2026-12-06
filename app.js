@@ -4,6 +4,10 @@ const products = [
 name:"Wireless Earbuds",
 price:"BZ$49.99",
 category:"electronics",
+condition:"New",
+seller:"BelizeShop",
+description:"Premium wireless earbuds with charging case and long battery life.",
+sale:"20% OFF",
 image:"https://picsum.photos/300?1"
 },
 
@@ -11,6 +15,10 @@ image:"https://picsum.photos/300?1"
 name:"Men's Sneakers",
 price:"BZ$75.00",
 category:"clothing",
+condition:"New",
+seller:"BelizeShop",
+description:"Comfortable everyday sneakers with modern design.",
+sale:"25% OFF",
 image:"https://picsum.photos/300?2"
 },
 
@@ -18,6 +26,10 @@ image:"https://picsum.photos/300?2"
 name:"Smart Watch",
 price:"BZ$89.99",
 category:"electronics",
+condition:"New",
+seller:"BelizeShop",
+description:"Track activity and notifications on the go.",
+sale:"30% OFF",
 image:"https://picsum.photos/300?3"
 },
 
@@ -25,6 +37,10 @@ image:"https://picsum.photos/300?3"
 name:"Women's Handbag",
 price:"BZ$65.00",
 category:"gifts",
+condition:"New",
+seller:"BelizeShop",
+description:"Stylish handbag perfect for everyday use.",
+sale:"20% OFF",
 image:"https://picsum.photos/300?4"
 },
 
@@ -32,6 +48,10 @@ image:"https://picsum.photos/300?4"
 name:"Coffee Maker",
 price:"BZ$120.00",
 category:"home",
+condition:"New",
+seller:"BelizeShop",
+description:"Modern coffee maker for your home.",
+sale:"15% OFF",
 image:"https://picsum.photos/300?5"
 }
 
@@ -45,9 +65,9 @@ document.getElementById("searchResults");
 
 function renderProducts(items, container){
 
-container.innerHTML = "";
+container.innerHTML="";
 
-items.forEach(product => {
+items.forEach(product=>{
 
 container.innerHTML += `
 
@@ -55,8 +75,15 @@ container.innerHTML += `
 onclick="openModal(
 '${product.name}',
 '${product.price}',
-'${product.image}'
+'${product.image}',
+'${product.condition}',
+'${product.seller}',
+'${product.description}'
 )">
+
+<div class="badge">
+${product.sale}
+</div>
 
 <img src="${product.image}">
 
@@ -78,7 +105,7 @@ renderProducts(products,productsContainer);
 renderProducts(products,searchResults);
 
 document.querySelectorAll(".category")
-.forEach(button => {
+.forEach(button=>{
 
 button.addEventListener("click",()=>{
 
@@ -87,11 +114,7 @@ button.dataset.category;
 
 if(category==="all"){
 
-renderProducts(
-products,
-productsContainer
-);
-
+renderProducts(products,productsContainer);
 return;
 
 }
@@ -135,7 +158,7 @@ function showPage(pageId){
 
 document
 .querySelectorAll(".page")
-.forEach(page => {
+.forEach(page=>{
 
 page.classList.remove("active");
 
@@ -153,39 +176,58 @@ document.getElementById("modal");
 function openModal(
 name,
 price,
-image
+image,
+condition,
+seller,
+description
 ){
 
 document.getElementById(
 "modalTitle"
-).innerText = name;
+).innerText=name;
 
 document.getElementById(
 "modalPrice"
-).innerText = price;
+).innerText=price;
+
+document.getElementById(
+"modalCondition"
+).innerText=
+"Condition: " + condition;
+
+document.getElementById(
+"modalSeller"
+).innerText=
+"Seller: " + seller;
+
+document.getElementById(
+"modalDescription"
+).innerText=
+description;
 
 document.getElementById(
 "modalImage"
-).src = image;
+).src=image;
 
-modal.style.display = "flex";
+modal.style.display=
+"flex";
 
 }
 
 document
 .getElementById("closeModal")
-.onclick = () => {
+.onclick=()=>{
 
-modal.style.display =
+modal.style.display=
 "none";
 
 };
 
-window.onclick = (e)=>{
+window.onclick=(e)=>{
 
 if(e.target===modal){
 
-modal.style.display =
+modal.style.display=
 "none";
 
 }
