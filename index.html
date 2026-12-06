@@ -9,8 +9,11 @@
 
 <link rel="stylesheet"
 href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
 </head>
 <body>
+
+<!-- HOME -->
 
 <div id="home-page" class="page active">
 
@@ -22,19 +25,35 @@ Belize<span>Shop</span>
 
 <div class="categories">
 
-<button class="category" data-category="all">All</button>
-<button class="category" data-category="electronics">Electronics</button>
-<button class="category" data-category="clothing">Clothing</button>
-<button class="category" data-category="home">Home</button>
-<button class="category" data-category="gifts">Gifts</button>
+<button class="category" data-category="all">
+All
+</button>
+
+<button class="category" data-category="electronics">
+Electronics
+</button>
+
+<button class="category" data-category="clothing">
+Clothing
+</button>
+
+<button class="category" data-category="home">
+Home
+</button>
+
+<button class="category" data-category="gifts">
+Gifts
+</button>
 
 </div>
 
-<h2>On Sale</h2>
+<h2>Featured Products</h2>
 
 <div id="products" class="products"></div>
 
 </div>
+
+<!-- SEARCH -->
 
 <div id="search-page" class="page">
 
@@ -50,6 +69,8 @@ placeholder="Search products...">
 <div id="searchResults" class="products"></div>
 
 </div>
+
+<!-- PROFILE -->
 
 <div id="profile-page" class="page">
 
@@ -79,15 +100,19 @@ Create Account
 
 </div>
 
+<!-- PRODUCT MODAL -->
+
 <div id="modal" class="modal">
 
 <div class="modal-content">
 
 <span id="closeModal">&times;</span>
 
-<img id="modalImage">
+<img id="modalImage" alt="Product">
 
 <h2 id="modalTitle"></h2>
+
+<p id="modalPrice"></p>
 
 <p id="modalCondition"></p>
 
@@ -103,21 +128,32 @@ Contact Seller
 
 </div>
 
+<!-- NAVIGATION -->
+
 <nav class="bottom-nav">
 
 <button onclick="showPage('home-page')">
+
 <i class="fas fa-home"></i>
+
 <span>Home</span>
+
 </button>
 
 <button onclick="showPage('search-page')">
+
 <i class="fas fa-search"></i>
+
 <span>Search</span>
+
 </button>
 
 <button onclick="showPage('profile-page')">
+
 <i class="fas fa-user"></i>
+
 <span>Profile</span>
+
 </button>
 
 </nav>
