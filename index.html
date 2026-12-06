@@ -1,168 +1,156 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BelizeShop</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BelizeShop</title>
 
-<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
 
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
+
 <body>
 
-<!-- HOME PAGE -->
+    <!-- HOME PAGE -->
 
-<div id="home-page" class="page active">
+    <div id="home-page" class="page active">
 
-    <h1 class="logo">
-        Belize<span>Shop</span>
-    </h1>
+        <h1 class="logo">
+            Belize<span>Shop</span>
+        </h1>
 
-    <h2>Categories</h2>
+        <h2>Categories</h2>
 
-    <div class="categories">
+        <div class="categories">
 
-        <button class="category" data-category="all">
-            All
-        </button>
+            <button class="category" data-category="all">
+                All
+            </button>
 
-        <button class="category" data-category="electronics">
-            Electronics
-        </button>
+            <button class="category" data-category="electronics">
+                Electronics
+            </button>
 
-        <button class="category" data-category="clothing">
-            Clothing
-        </button>
+            <button class="category" data-category="clothing">
+                Clothing
+            </button>
 
-        <button class="category" data-category="home">
-            Home
-        </button>
+            <button class="category" data-category="home">
+                Home
+            </button>
 
-        <button class="category" data-category="gifts">
-            Gifts
-        </button>
+            <button class="category" data-category="gifts">
+                Gifts
+            </button>
 
-    </div>
-
-    <h2>Featured Products</h2>
-
-    <div id="products" class="products"></div>
-
-</div>
-
-<!-- SEARCH PAGE -->
-
-<div id="search-page" class="page">
-
-    <h1 class="logo">
-        Belize<span>Shop</span>
-    </h1>
-
-    <input
-        type="text"
-        id="searchInput"
-        placeholder="Search products..."
-    >
-
-    <div id="searchResults" class="products"></div>
-
-</div>
-
-<!-- PROFILE PAGE -->
-
-<div id="profile-page" class="page">
-
-    <h1 class="logo">
-        Belize<span>Shop</span>
-    </h1>
-
-    <div class="profile-card">
-
-        <div class="avatar">
-            <i class="fas fa-user"></i>
         </div>
 
-        <h2>Welcome</h2>
+        <h2>Featured Products</h2>
 
-        <p>Buy and Sell on BelizeShop</p>
-
-        <button class="blue-btn">
-            Sign In
-        </button>
-
-        <button class="outline-btn">
-            Create Account
-        </button>
+        <div id="products" class="products"></div>
 
     </div>
 
-</div>
+    <!-- SEARCH PAGE -->
 
-<!-- PRODUCT MODAL -->
+    <div id="search-page" class="page">
 
-<div id="modal" class="modal">
+        <h1 class="logo">
+            Belize<span>Shop</span>
+        </h1>
 
-    <div class="modal-content">
+        <input type="text"
+            id="searchInput"
+            placeholder="Search products...">
 
-        <span id="closeModal">&times;</span>
-
-        <img
-            id="modalImage"
-            alt="Product Image"
-        >
-
-        <h2 id="modalTitle"></h2>
-
-        <p id="modalPrice"></p>
-
-        <p id="modalCondition"></p>
-
-        <p id="modalSeller"></p>
-
-        <p id="modalDescription"></p>
-
-        <button class="blue-btn">
-            Contact Seller
-        </button>
+        <div id="searchResults" class="products"></div>
 
     </div>
 
-</div>
+    <!-- PROFILE PAGE -->
 
-<!-- BOTTOM NAVIGATION -->
+    <div id="profile-page" class="page">
 
-<nav class="bottom-nav">
+        <h1 class="logo">
+            Belize<span>Shop</span>
+        </h1>
 
-    <button onclick="showPage('home-page')">
+        <div class="profile-card">
 
-        <i class="fas fa-home"></i>
+            <div class="avatar">
+                <i class="fas fa-user"></i>
+            </div>
 
-        <span>Home</span>
+            <h2>Welcome</h2>
 
-    </button>
+            <p>Buy and Sell on BelizeShop</p>
 
-    <button onclick="showPage('search-page')">
+            <button class="blue-btn">
+                Sign In
+            </button>
 
-        <i class="fas fa-search"></i>
+            <button class="outline-btn">
+                Create Account
+            </button>
 
-        <span>Search</span>
+        </div>
 
-    </button>
+    </div>
 
-    <button onclick="showPage('profile-page')">
+    <!-- PRODUCT POPUP -->
 
-        <i class="fas fa-user"></i>
+    <div id="modal" class="modal">
 
-        <span>Profile</span>
+        <div class="modal-content">
 
-    </button>
+            <span id="closeModal">&times;</span>
 
-</nav>
+            <img id="modalImage" alt="Product Image">
 
-<script src="app.js"></script>
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalPrice"></p>
+
+            <p id="modalCondition"></p>
+
+            <p id="modalSeller"></p>
+
+            <p id="modalDescription"></p>
+
+            <button class="blue-btn">
+                Contact Seller
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- BOTTOM NAVIGATION -->
+
+    <nav class="bottom-nav">
+
+        <button onclick="showPage('home-page')">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </button>
+
+        <button onclick="showPage('search-page')">
+            <i class="fas fa-search"></i>
+            <span>Search</span>
+        </button>
+
+        <button onclick="showPage('profile-page')">
+            <i class="fas fa-user"></i>
+            <span>Profile</span>
+        </button>
+
+    </nav>
+
+    <script src="app.js"></script>
 
 </body>
+
 </html>
